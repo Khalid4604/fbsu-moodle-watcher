@@ -63,7 +63,6 @@
   },
   "notifications": {
     "ids": [
-      "464185",
       "504862",
       "506554",
       "509513"
@@ -216,5 +215,5 @@
       "Wed 9 Dec 2026 11AM - 12:30PM | Regular class session | ? | ? / 10"
     ]
   },
-  "last_checked": 1796258420
+  "last_checked": 1796347745
 }
