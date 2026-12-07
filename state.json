@@ -18,10 +18,14 @@
       "64374",
       "64756",
       "66183",
-      "66759"
+      "66759",
+      "67464",
+      "67474",
+      "67486"
     ],
     "5642": [
       "53069",
+      "56126",
       "56127",
       "56128",
       "56129",
@@ -57,7 +61,9 @@
       "9047",
       "9396"
     ],
-    "5642": [],
+    "5642": [
+      "7795"
+    ],
     "5502": [
       "8187"
     ],
@@ -67,7 +73,9 @@
     "ids": [
       "504862",
       "506554",
-      "509513"
+      "509513",
+      "517758",
+      "517880"
     ]
   },
   "attendance": {
@@ -94,6 +102,7 @@
       "Mon 5 Oct 2026 12AM | Regular class session | ? | ? / 10",
       "Mon 5 Oct 2026 12AM | Regular class session | Present | 10 / 10",
       "Mon 7 Dec 2026 12AM | Regular class session | ? | ? / 10",
+      "Mon 7 Dec 2026 12AM | Regular class session | Present | 10 / 10",
       "Mon 7 Sept 2026 12AM | Regular class session | Absent | 0 / 10",
       "Mon 7 Sept 2026 12AM | Regular class session | Present | 10 / 10",
       "Mon 9 Nov 2026 12AM | Regular class session | ? | ? / 10",
@@ -152,6 +161,7 @@
       "Mon 30 Nov 2026 6:30PM - 8PM | Regular class session | ? | ? / 10",
       "Mon 5 Oct 2026 6:30PM - 8PM | Regular class session | ? | ? / 10",
       "Mon 5 Oct 2026 6:30PM - 8PM | Regular class session | Present | 10 / 10 | Self-recorded",
+      "Mon 7 Dec 2026 6:30PM - 8PM | Regular class session",
       "Mon 7 Dec 2026 6:30PM - 8PM | Regular class session | ? | ? / 10",
       "Mon 7 Sept 2026 6:30PM - 8PM | Regular class session | Present | 10 / 10 | Self-recorded",
       "Mon 9 Nov 2026 6:30PM - 8PM | Regular class session | ? | ? / 10",
@@ -217,5 +227,5 @@
       "Wed 9 Dec 2026 11AM - 12:30PM | Regular class session | ? | ? / 10"
     ]
   },
-  "last_checked": 1796617984
+  "last_checked": 1796659528
 }
